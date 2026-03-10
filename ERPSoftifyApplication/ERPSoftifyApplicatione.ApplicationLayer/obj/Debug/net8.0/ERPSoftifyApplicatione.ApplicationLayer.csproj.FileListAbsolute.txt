@@ -1,0 +1,17 @@
+C:\ERPSoftifyApplication\ERPSoftifyApplicatione.ApplicationLayer\bin\Debug\net8.0\ERPSoftifyApplicatione.ApplicationLayer.deps.json
+C:\ERPSoftifyApplication\ERPSoftifyApplicatione.ApplicationLayer\bin\Debug\net8.0\ERPSoftifyApplicatione.ApplicationLayer.runtimeconfig.json
+C:\ERPSoftifyApplication\ERPSoftifyApplicatione.ApplicationLayer\bin\Debug\net8.0\ERPSoftifyApplicatione.ApplicationLayer.dll
+C:\ERPSoftifyApplication\ERPSoftifyApplicatione.ApplicationLayer\bin\Debug\net8.0\ERPSoftifyApplicatione.ApplicationLayer.pdb
+C:\ERPSoftifyApplication\ERPSoftifyApplicatione.ApplicationLayer\bin\Debug\net8.0\ERPSoftifyApplication.DomainLayer.dll
+C:\ERPSoftifyApplication\ERPSoftifyApplicatione.ApplicationLayer\bin\Debug\net8.0\ERPSoftifyApplication.DomainLayer.pdb
+C:\ERPSoftifyApplication\ERPSoftifyApplicatione.ApplicationLayer\obj\Debug\net8.0\ERPSoftifyApplicatione.ApplicationLayer.csproj.AssemblyReference.cache
+C:\ERPSoftifyApplication\ERPSoftifyApplicatione.ApplicationLayer\obj\Debug\net8.0\ERPSoftifyApplicatione.ApplicationLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\ERPSoftifyApplication\ERPSoftifyApplicatione.ApplicationLayer\obj\Debug\net8.0\ERPSoftifyApplicatione.ApplicationLayer.AssemblyInfoInputs.cache
+C:\ERPSoftifyApplication\ERPSoftifyApplicatione.ApplicationLayer\obj\Debug\net8.0\ERPSoftifyApplicatione.ApplicationLayer.AssemblyInfo.cs
+C:\ERPSoftifyApplication\ERPSoftifyApplicatione.ApplicationLayer\obj\Debug\net8.0\ERPSoftifyApplicatione.ApplicationLayer.csproj.CoreCompileInputs.cache
+C:\ERPSoftifyApplication\ERPSoftifyApplicatione.ApplicationLayer\obj\Debug\net8.0\ERPSofti.EA183D88.Up2Date
+C:\ERPSoftifyApplication\ERPSoftifyApplicatione.ApplicationLayer\obj\Debug\net8.0\ERPSoftifyApplicatione.ApplicationLayer.dll
+C:\ERPSoftifyApplication\ERPSoftifyApplicatione.ApplicationLayer\obj\Debug\net8.0\refint\ERPSoftifyApplicatione.ApplicationLayer.dll
+C:\ERPSoftifyApplication\ERPSoftifyApplicatione.ApplicationLayer\obj\Debug\net8.0\ERPSoftifyApplicatione.ApplicationLayer.pdb
+C:\ERPSoftifyApplication\ERPSoftifyApplicatione.ApplicationLayer\obj\Debug\net8.0\ERPSoftifyApplicatione.ApplicationLayer.genruntimeconfig.cache
+C:\ERPSoftifyApplication\ERPSoftifyApplicatione.ApplicationLayer\obj\Debug\net8.0\ref\ERPSoftifyApplicatione.ApplicationLayer.dll

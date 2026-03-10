@@ -1,0 +1,17 @@
+C:\ERPSoftifyApplication\ERPSoftifyApplication.InfrastructureLayer\bin\Debug\net8.0\ERPSoftifyApplication.InfrastructureLayer.deps.json
+C:\ERPSoftifyApplication\ERPSoftifyApplication.InfrastructureLayer\bin\Debug\net8.0\ERPSoftifyApplication.InfrastructureLayer.runtimeconfig.json
+C:\ERPSoftifyApplication\ERPSoftifyApplication.InfrastructureLayer\bin\Debug\net8.0\ERPSoftifyApplication.InfrastructureLayer.dll
+C:\ERPSoftifyApplication\ERPSoftifyApplication.InfrastructureLayer\bin\Debug\net8.0\ERPSoftifyApplication.InfrastructureLayer.pdb
+C:\ERPSoftifyApplication\ERPSoftifyApplication.InfrastructureLayer\bin\Debug\net8.0\ERPSoftifyApplication.DomainLayer.dll
+C:\ERPSoftifyApplication\ERPSoftifyApplication.InfrastructureLayer\bin\Debug\net8.0\ERPSoftifyApplication.DomainLayer.pdb
+C:\ERPSoftifyApplication\ERPSoftifyApplication.InfrastructureLayer\obj\Debug\net8.0\ERPSoftifyApplication.InfrastructureLayer.csproj.AssemblyReference.cache
+C:\ERPSoftifyApplication\ERPSoftifyApplication.InfrastructureLayer\obj\Debug\net8.0\ERPSoftifyApplication.InfrastructureLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\ERPSoftifyApplication\ERPSoftifyApplication.InfrastructureLayer\obj\Debug\net8.0\ERPSoftifyApplication.InfrastructureLayer.AssemblyInfoInputs.cache
+C:\ERPSoftifyApplication\ERPSoftifyApplication.InfrastructureLayer\obj\Debug\net8.0\ERPSoftifyApplication.InfrastructureLayer.AssemblyInfo.cs
+C:\ERPSoftifyApplication\ERPSoftifyApplication.InfrastructureLayer\obj\Debug\net8.0\ERPSoftifyApplication.InfrastructureLayer.csproj.CoreCompileInputs.cache
+C:\ERPSoftifyApplication\ERPSoftifyApplication.InfrastructureLayer\obj\Debug\net8.0\ERPSofti.12BE0841.Up2Date
+C:\ERPSoftifyApplication\ERPSoftifyApplication.InfrastructureLayer\obj\Debug\net8.0\ERPSoftifyApplication.InfrastructureLayer.dll
+C:\ERPSoftifyApplication\ERPSoftifyApplication.InfrastructureLayer\obj\Debug\net8.0\refint\ERPSoftifyApplication.InfrastructureLayer.dll
+C:\ERPSoftifyApplication\ERPSoftifyApplication.InfrastructureLayer\obj\Debug\net8.0\ERPSoftifyApplication.InfrastructureLayer.pdb
+C:\ERPSoftifyApplication\ERPSoftifyApplication.InfrastructureLayer\obj\Debug\net8.0\ERPSoftifyApplication.InfrastructureLayer.genruntimeconfig.cache
+C:\ERPSoftifyApplication\ERPSoftifyApplication.InfrastructureLayer\obj\Debug\net8.0\ref\ERPSoftifyApplication.InfrastructureLayer.dll

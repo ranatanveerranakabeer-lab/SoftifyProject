@@ -1,0 +1,11 @@
+C:\ERPSoftifyApplication\ERPSoftifyApplication.DomainLayer\bin\Debug\net8.0\ERPSoftifyApplication.DomainLayer.deps.json
+C:\ERPSoftifyApplication\ERPSoftifyApplication.DomainLayer\bin\Debug\net8.0\ERPSoftifyApplication.DomainLayer.dll
+C:\ERPSoftifyApplication\ERPSoftifyApplication.DomainLayer\bin\Debug\net8.0\ERPSoftifyApplication.DomainLayer.pdb
+C:\ERPSoftifyApplication\ERPSoftifyApplication.DomainLayer\obj\Debug\net8.0\ERPSoftifyApplication.DomainLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\ERPSoftifyApplication\ERPSoftifyApplication.DomainLayer\obj\Debug\net8.0\ERPSoftifyApplication.DomainLayer.AssemblyInfoInputs.cache
+C:\ERPSoftifyApplication\ERPSoftifyApplication.DomainLayer\obj\Debug\net8.0\ERPSoftifyApplication.DomainLayer.AssemblyInfo.cs
+C:\ERPSoftifyApplication\ERPSoftifyApplication.DomainLayer\obj\Debug\net8.0\ERPSoftifyApplication.DomainLayer.csproj.CoreCompileInputs.cache
+C:\ERPSoftifyApplication\ERPSoftifyApplication.DomainLayer\obj\Debug\net8.0\ERPSoftifyApplication.DomainLayer.dll
+C:\ERPSoftifyApplication\ERPSoftifyApplication.DomainLayer\obj\Debug\net8.0\refint\ERPSoftifyApplication.DomainLayer.dll
+C:\ERPSoftifyApplication\ERPSoftifyApplication.DomainLayer\obj\Debug\net8.0\ERPSoftifyApplication.DomainLayer.pdb
+C:\ERPSoftifyApplication\ERPSoftifyApplication.DomainLayer\obj\Debug\net8.0\ref\ERPSoftifyApplication.DomainLayer.dll
